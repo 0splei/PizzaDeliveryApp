@@ -1,0 +1,23 @@
+{
+  "name": "pizzaproject",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "format": "prettier --write \"src/**/*.{js,jsx}\"",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/0splei/PizzaDeliveryApp.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/0splei/PizzaDeliveryApp/issues"
+  },
+  "homepage": "https://github.com/0splei/PizzaDeliveryApp#readme",
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  }
+}
