@@ -8,14 +8,17 @@ const App = () => {
       <Pizza
         name="Pepperoni"
         description="Pepperoni, cheese, and other stuff"
+        image={"/public/pizzas/pepperoni.webp"}
       ></Pizza>
       <Pizza
         name="Hawaiian"
         description="Pineapple, Ham, and other stuff"
+        image={"/public/pizzas/pepperoni.webp"}
       ></Pizza>
       <Pizza
         name="Hawaiian Chicken BBQ"
         description="Pineapple, chicken, and BBQ"
+        image={"/public/pizzas/pepperoni.webp"}
       ></Pizza>
     </div>
   );
